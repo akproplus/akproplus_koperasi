@@ -1,0 +1,1 @@
+export { HrmView } from './HrmView';

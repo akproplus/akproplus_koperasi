@@ -1,0 +1,1 @@
+export { ManufacturingView } from './ManufacturingView';

@@ -1,0 +1,1 @@
+export { MasterView } from './MasterView';

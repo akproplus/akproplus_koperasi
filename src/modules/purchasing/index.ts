@@ -1,0 +1,1 @@
+export { PurchasingView } from './PurchasingView';

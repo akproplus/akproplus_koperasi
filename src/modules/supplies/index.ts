@@ -1,0 +1,1 @@
+export { SuppliesView } from './SuppliesView';

@@ -1,0 +1,1 @@
+export { FixedAssetsView } from './FixedAssetsView';
